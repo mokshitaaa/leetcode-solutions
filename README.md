@@ -10,6 +10,7 @@
 | [0041-first-missing-positive](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0074-search-a-2d-matrix](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0268-missing-number) |
 ## Hash Table
@@ -82,4 +83,8 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/mokshitaaa/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
